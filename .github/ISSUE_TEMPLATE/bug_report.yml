@@ -1,0 +1,57 @@
+name: 🐛 Reporte de bug
+description: Reporta un problema para ayudarnos a mejorar
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por reportar un bug. Por favor incluye el máximo detalle posible.
+  - type: input
+    id: browser
+    attributes:
+      label: Navegador y versión
+      placeholder: "Chrome 123 / Edge 123 / etc."
+    validations:
+      required: true
+  - type: dropdown
+    id: webgpu
+    attributes:
+      label: WebGPU
+      options:
+        - "Sí, está habilitado"
+        - "No / no estoy seguro"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos para reproducir
+      description: Enumera pasos claros para reproducir el bug.
+      placeholder: |
+        1. Ir a ...
+        2. Abrir ...
+        3. Hacer click en ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Resultado esperado
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Resultado actual
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / capturas
+      description: Pega logs relevantes (consola del navegador, service worker, etc.) o adjunta capturas.
+      render: shell
+    validations:
+      required: false
+

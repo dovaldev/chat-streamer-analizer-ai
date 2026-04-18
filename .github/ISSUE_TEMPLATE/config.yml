@@ -1,0 +1,6 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Preguntas / soporte
+    url: https://github.com/<owner>/<repo>/discussions
+    about: Usa Discussions para preguntas generales y soporte.
+

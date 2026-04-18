@@ -1,0 +1,39 @@
+name: ✨ Solicitud de funcionalidad
+description: Propón una mejora o nueva funcionalidad
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por la propuesta. Cuanto más contexto, mejor.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema / necesidad
+      description: ¿Qué problema resuelve esta funcionalidad?
+      placeholder: "Ahora mismo..."
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Propuesta
+      description: Describe la solución que propones.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternativas consideradas
+      description: Otras formas de resolverlo (si aplica).
+    validations:
+      required: false
+  - type: textarea
+    id: additional
+    attributes:
+      label: Contexto adicional
+      description: Screenshots, links, ejemplos de chats, etc.
+    validations:
+      required: false
+

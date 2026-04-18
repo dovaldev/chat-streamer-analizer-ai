@@ -1,0 +1,61 @@
+{
+  "name": "chat-streamer-analizer-ai",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Extensión MV3 para analizar en tiempo real el chat de streamers con IA local (WebGPU + WebLLM).",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm generate:icons && vite",
+    "build": "pnpm generate:icons && tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "check": "tsc -b --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "generate:icons": "node scripts/generate-icons.mjs"
+  },
+  "dependencies": {
+    "@mlc-ai/web-llm": "^0.2.82",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.511.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.3.0",
+    "tailwind-merge": "^3.0.2",
+    "uuid": "^13.0.0",
+    "zustand": "^5.0.3"
+  },
+  "devDependencies": {
+    "@crxjs/vite-plugin": "2.4.0",
+    "@eslint/js": "^9.25.0",
+    "@types/chrome": "^0.1.40",
+    "@types/node": "^22.15.30",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.4.1",
+    "autoprefixer": "^10.4.21",
+    "babel-plugin-react-dev-locator": "^1.0.0",
+    "eslint": "^9.25.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.19",
+    "globals": "^16.0.0",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17",
+    "typescript": "~5.8.3",
+    "typescript-eslint": "^8.30.1",
+    "vite": "^6.3.5",
+    "vite-plugin-trae-solo-badge": "^1.0.0",
+    "vite-tsconfig-paths": "^5.1.4",
+    "vitest": "^4.1.4",
+    "sharp": "^0.34.5"
+  },
+  "pnpm": {
+    "overrides": {
+      "@crxjs/vite-plugin>rollup": "2.80.0"
+    },
+    "onlyBuiltDependencies": [
+      "sharp"
+    ]
+  }
+}

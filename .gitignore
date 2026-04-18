@@ -1,0 +1,69 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Node / package managers
+node_modules/
+package-lock.json
+yarn.lock
+.pnp.*
+.yarn/
+
+# Builds / outputs
+dist/
+dist-ssr/
+*.local
+*.tsbuildinfo
+
+# Env
+.env
+.env.*
+!.env.example
+.envrc
+.direnv/
+
+# Coverage / reports
+coverage
+*.lcov
+
+# Caches
+.cache
+.vite
+.eslintcache
+.pnpm-store
+.turbo
+.parcel-cache
+.rollup.cache
+
+# Browser extension packaging artifacts
+*.crx
+*.pem
+*.xpi
+web-ext-artifacts/
+
+# IDEs and Editors
+.vscode/
+.idea/
+.history/
+*.iml
+*.code-workspace
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Misc
+*.tgz
+tmp/
+temp/
+.tmp/
+.temp/
+.trae/
